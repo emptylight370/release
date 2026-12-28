@@ -59,7 +59,8 @@
 | [Open on ScriptCat](https://scriptcat.org/zh-CN/script-show-page/7787)
 
 自动从官方的快照审查器跳转到第三方的快照审查器。默认从 `i.gkd.li` 跳转到 `li.chenge.eu.org`。  
-如果选择跳转到自定义的第三方网站，则需要在脚本设置中添加作用域，以在目标站点显示脚本设置菜单。
+如果选择跳转到自定义的第三方网站，则需要在脚本设置中添加作用域，以在目标站点显示脚本设置菜单。  
+目前默认跳转的 `li.chenge.eu.org` 疑似关闭，建议自行修改重定向目标或关闭脚本。
 
 ## Microsoft Learn redirect
 
@@ -73,6 +74,13 @@
 [Open on GitHub](ld246-mute.user.js)
 
 总有视频带有各种配乐，全都关了。同时添加了流云为作用域。
+
+## 链滴自动签到
+
+[Open on GitHub (checkin)](ld246-checkin.user.js) [Open on GitHub (background)](ld246-checkin_bg.user.js)
+
+用 ScriptCat 的后台脚本功能自动打开签到页面（链滴），然后用签到脚本执行点击按钮签到操作。后台脚本不能操作 DOM 因此上方两个脚本都要安装。  
+如果要自动打开流云的签到页面需要自行修改后台脚本，签到脚本同时适用于链滴社区和流云社区的签到页面。
 
 ## 蓝奏云增强
 

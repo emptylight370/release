@@ -1,5 +1,8 @@
 # Scripts
 
+> [!WARNING]
+> 迁移到[emptylight370/userscript](https://github.com/emptylight370/userscript)，需要重新安装脚本。
+
 > [!NOTE]
 > 以下脚本最初面向 Tampermonkey 开发，后续面向 ScriptCat 开发。各脚本最终支持 Tampermonkey 的版本见备注。在此版本后，可能使用到 ScriptCat 独占的功能，不保证兼容性。
 > 未标注脚本默认面向 ScriptCat 开发。
